@@ -1,4 +1,4 @@
-    Make sure to generate a session file, by running windows_startup_script.py on your local pc/Termux before deploying it on Heroku.
+> Make sure to generate a session file, by running windows_startup_script.py on your Local PC (if you're running Windows), Run the module on Python if you're runnning Linux or TermUX before deploying it on Heroku.
 
 For using Heroku CLI on termux, please Google on it.
 - Make sure you followed the instruction to setup the config file/ENV variables.
