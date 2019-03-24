@@ -2,7 +2,7 @@
 
 > Although this was originally designed to run on linux distros ( maybe windows meme too).. you can also run userbot on your Android smartphones. this actually comes handy, if you don't have any server host.. or you just want to try. Assuming you have basic linux cmd & bash knowledge, and have [Termux](https://play.google.com/store/apps/details?id=com.termux) installed
 
-**Make sure to enable Storage permission of termux.. otherwise it'll give you error when accessing SDCard**
+**Make sure to enable Storage permission of termux, otherwise it'll give you error when accessing SDCard**
 
 ### Installing requirements:
 - Install build packages
@@ -22,9 +22,9 @@
 `pip install -r requirements.txt`
 
 ### Creating Config:
-a conifg file is used to configure your userbot.. it contains your api keys, db url and other settings. here is one [sample_config](../blob/master/sample_config.env)
+a config file is used to configure your userbot.. it contains your api keys, db url and other settings. here is one [sample_config](../blob/master/sample_config.env)
 
-this is little bit tricky.. as Termux doesn't hv proper way to edit files
+this is little bit tricky.. as Termux doesn't have proper way to edit files
 - copy config to sdcard
 
 ` cp sample_config.env /sdcard/config.env`
@@ -42,7 +42,7 @@ if you want to use a database (optional) with your bot, then add your database u
 ### Lets run it:
 assuming you have followed all above steps.. and installed all requirements
 
-- generate usebot session
+- generate userbot session
 
 `python -m userbot test`
 
@@ -53,7 +53,7 @@ assuming you have followed all above steps.. and installed all requirements
 if everything worked great.. your bot should be running now. type _.alive_ on any chat to check.
 
 ### Running your bot with a Database:
-while you can run your bot without any DB, having a Database will give you access to more powerfull features of your usebot, like auto manage of your pm, notes saving, filters etc.
+while you can run your bot without any DB, having a Database will give you access to more powerful features of your userbot, like auto manage of your pm, notes saving, filters etc.
 fortunately you can create a database with termux
 
 - install postgresql
@@ -82,7 +82,7 @@ a typical database url looks like that:
 
 `sqldbtype://username:pw@hostname:port/db_name`
 
-Replace sqldbtype with whichever db youre using (eg postgres, mysql, sqllite, etc) repeat for your username, password, hostname (localhost?), port (5432?), and db name. password can be left empty.. if not set.
+Replace sqldbtype with whichever db you're using (eg postgres, mysql, SQlite, etc) repeat for your username, password, hostname (localhost?), port (5432?), and db name. password can be left empty.. if not set.
 
 **for above tutorial, our URL will be like this:**
 
