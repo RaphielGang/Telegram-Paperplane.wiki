@@ -15,7 +15,7 @@
 
 - Install python dependencies
 
-`cd Telegram-Userbot`
+`cd Telegram-UserBot`
 
 `pip install -r requirements.txt`
 
@@ -90,4 +90,4 @@ just remember that each time, you have to run your sql server first.. then your 
 
 to start sql server, run `pg_ctl -D $PREFIX/var/lib/postgresql start` and then `python -m userbot` to run userbot
 
-to stop your userbot, run `kill postgres` to first stop sql server, then `killall python` for bot
+to stop your userbot, run `killall postgres` to first stop sql server, then `killall python` for bot
