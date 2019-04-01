@@ -5,7 +5,7 @@
 ### Installing requirements:
 - Install build packages
 
-`pkg install clang curl git python python-dev postgresql-dev libcrypt-dev libffi-dev openssl-dev libxml2-dev libxslt-dev libjpeg-turbo-dev make ndk-sysroot readline`
+`pkg install clang curl python python-dev postgresql-dev libcrypt-dev libffi-dev openssl-dev libxml2-dev libxslt-dev libjpeg-turbo-dev ndk-sysroot make`
 
 `pkg upgrade`
 
