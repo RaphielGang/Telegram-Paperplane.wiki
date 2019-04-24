@@ -1,7 +1,7 @@
 
 ### Before you start:
 
-Clone this repo `git clone https://github.com/baalajimaestro/Telegram-UserBot`
+Clone this repo `git clone https://github.com/RaphielGang/Telegram-UserBot`
 
 Pip install all the requirements, `pip3 install -r requirements.txt`
 
