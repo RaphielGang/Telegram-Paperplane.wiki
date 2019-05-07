@@ -5,6 +5,8 @@
 ### Installing requirements:
 - Install build packages
 
+`apt-get update; apt-get upgrade`
+`apt-get install zlib zlib-dev curl wget libwebp libwebp-dev libjpeg*`
 `pkg install clang curl python python-dev postgresql-dev libcrypt-dev libffi-dev openssl-dev libxml2-dev libxslt-dev libjpeg-turbo-dev ndk-sysroot make`
 
 `pkg upgrade`
